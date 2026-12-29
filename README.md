@@ -2,6 +2,7 @@
 
 - 公式ストア： [Hand of Fate: Hordes（Steam）](https://store.steampowered.com/app/3075410)
 - 制作者： [nnn3games](https://nnn3games.github.io/)
+- 実際に使用した動画： [YouTube](https://youtu.be/Jri6U_lCBNM)
 
 ## ダウンロード
 
